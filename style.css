@@ -1,0 +1,41 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    width: 900px;
+    margin: 40px;
+    gap: 40px;
+}
+
+.karta {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    overflow: scroll;
+}
+
+.karta img {
+    width: 120px;
+    height: 120px;
+}
+
+.karta p {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.karta span {
+    font-size: 13px;
+    color: #666;
+    display: block;
+    margin-top: 6px;
+}
